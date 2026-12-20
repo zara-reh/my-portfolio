@@ -2,9 +2,107 @@
 <html>
 	<head>
 		<title>Zara's Portfolio</title>
-	</head>
+        <link href="https://fonts.googleapis.com/css2?family=Silkscreen&family=VT323&display=swap" rel="stylesheet">        <style>
+            body {
+                font-family: 'VT323', monospace;
+                font-size: 20px;
+                color: #2D3748;
+                margin: 0;
+                padding: 40px 20px;
+                background-color: #d9efff;
+                text-align: center;
+                background-image: linear-gradient(#c2e2f7 2px, transparent 2px), linear-gradient(90deg, #c2e2f7 2px, transparent 2px);
+                background-size: 24px 24px;
+            }
+
+            .container {
+                max-width: 1200px;
+                margin: 0 auto;
+            }
+
+            h1, h2, h3 {
+                font-family: 'Silkscreen', cursive;
+                color: #1A365D;
+            }
+
+            .accent-blue {
+                color: rgb(63, 146, 201);
+                font-weight: 500;
+            }
+
+            .projects-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(4px, 1fr));
+                gap: 25px;
+                margin-top: 20px;
+            }
+
+            .project-card {
+                background: #FFFFFF;
+                border-radius: 0px;
+                padding: 16px;
+                border: 3px solid #1A365D;
+                box-shadow: 5px 5px 0px #1A365D;    
+                aspect-ratio: 1 / 1;
+                box-sizing: border-box; /* makes every box same despite text length */
+                overflow-y: auto;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+            }
+
+            .project-card:hover {
+                transform: translate(3px, 3px);
+                box-shadow: 2px 2px 0px #1A365D;
+            }
+
+            .project-icon {
+                width: 100px;
+                height: 100px;
+                border-radius: 14px;
+                object-fit: cover;
+                margin-bottom: 12px;
+            }
+
+        </style>
+    </head>
+
 	<body>
-		<h1>Zara's Portfolio</h1>
-		<p>I'm a sophomore in High School trying to build my web development skills.</p>
-	</body>
+		<div class="container">
+            <h1>Zara's Portfolio</h1>
+            <p>I'm a sophomore in High School trying to build my web development skills.</p>
+            <h2>About me</h2>
+            <p>I enjoy reading and drawing in my free time. My favorite color is <span class="accent-blue">blue</span></p>
+            <h2>Skills</h2>
+            <p>I have experience with Fusion 360 CAD, Python, and Java. I'm currently learning more about web/app development along with Godot for game development.</p>
+            <h2>My Projects</h2>
+           
+            <div class="projects-grid"> 
+                <div class="project-card">
+                    <h3>Fusion Castle</h3>
+                    <img src="castle.png" alt="Castle" class="project-icon">
+                    <p>A 3D model of a castle built in Fusion 360.</p>
+                </div>
+
+                <div class="project-card">
+                    <h3>BloomLocal</h3>
+                    <img src="app icon.svg" alt="BloomLocal" class="project-icon">
+                    <p>An app made to help the community support local pollinators</p>
+                </div>
+
+                <div class="project-card">
+                    <h3>BloomLocal</h3>
+                    <img src="app icon.svg" alt="BloomLocal" class="project-icon">
+                    <p>An app made to help the community support local pollinators</p>
+                </div>
+
+                <div class="project-card">
+                    <h3>BloomLocal</h3>
+                    <img src="app icon.svg" alt="BloomLocal" class="project-icon">
+                    <p>An app made to help the community support local pollinators</p>
+                </div>
+            </div>
+        </div>
+    </body>
 </html>
